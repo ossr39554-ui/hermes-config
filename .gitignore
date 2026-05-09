@@ -1,0 +1,49 @@
+# Sensitive files - DO NOT COMMIT
+.env
+.env.local
+.env.production
+auth.json
+config.yaml
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.log.*
+
+# State and runtime files
+gateway_state.json
+gateway.pid
+gateway.lock
+processes.json
+.auth.lock
+
+# Cache directories
+cache/
+logs/
+checkpoints/
+pastes/
+sessions/
+sandboxes/
+audio_cache/
+image_cache/
+
+# Large embedded repos (built separately)
+hermes-agent/
+skills/khazix-skills/
+
+# Conversation history and cron outputs
+.hermes_history
+cron/output/
+
+# Misc
+auth.lock
+models_dev_cache.json
+config.yaml.backup-*
+bin/tirith
+skills/.usage.json
+
+# Temporary files
+.DS_Store
+*.swp
+*.swo
+*~

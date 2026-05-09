@@ -1,0 +1,152 @@
+{
+  "jobs": [
+    {
+      "id": "18e7efed159c",
+      "name": "AI \u6bcf\u65e5\u7b80\u62a5",
+      "prompt": "\u6267\u884c ai-daily-briefing skill \u7684\u6307\u793a\uff0c\u751f\u6210\u4eca\u65e5 AI \u65e5\u62a5\u3002",
+      "skills": [
+        "ai-daily-briefing",
+        "blogwatcher"
+      ],
+      "skill": "ai-daily-briefing",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 0 * * *",
+        "display": "0 0 * * *"
+      },
+      "schedule_display": "0 0 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 16
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-04-23T11:06:13.966968+08:00",
+      "next_run_at": "2026-05-10T00:00:00+08:00",
+      "last_run_at": "2026-05-09T12:22:09.650860+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "local",
+      "origin": null
+    },
+    {
+      "id": "dc70f3d3cba8",
+      "name": "\u5e7f\u5dde\u6d3b\u52a8\u65e5\u62a5",
+      "prompt": "\u6267\u884c\u4ee5\u4e0b\u6b65\u9aa4\u6293\u53d6\u5e7f\u5dde\u7ebf\u4e0b\u6d3b\u52a8\uff08AI/\u7535\u5546/\u4e91/\u6280\u672f\u76f8\u5173\uff09\uff1a\n\n\u3010\u7b2c\u4e00\u6b65\uff1a\u63a2\u67e5\u5404\u6570\u636e\u6e90\u3011\n\n\u6309\u4ee5\u4e0b\u987a\u5e8f\u8bbf\u95ee\u6570\u636e\u6e90\uff0c\u4f18\u5148\u627e\u5e7f\u5dde\u5730\u533a\u3001\u2264300\u5143\u3001\u4e2a\u4eba\u53ef\u62a5\u540d\u7684\u6d3b\u52a8\uff1a\n\n\u3010P0 \u5b98\u65b9/\u5934\u90e8\u3011\n1. GDG \u5e7f\u5dde \u2192 \u8bbf\u95ee `https://developers.google.com/community/build-with-ai` \uff0c\u641c\u7d22 \"Guangzhou\"\uff0c\u627e\u5e7f\u5dde\u7ad9\u6d3b\u52a8\n2. \u817e\u8baf\u4e91\u6280\u672f\u6c99\u9f99 \u2192 \u8bbf\u95ee `https://cloud.tencent.com/developer/salon/activities?status=10&type=1` \uff08browser\u5de5\u5177\uff0cJS\u6e32\u67d3\uff09\uff0c\u5411\u4e0b\u6eda\u52a8\u627e\u6d3b\u52a8\u5361\u7247\n3. DataWhale \u2192 `https://www.datawhale.cn/activity`\uff08\u6ce8\u610f\uff1a.com\u88abDNS\u52ab\u6301\uff0c\u5b98\u65b9\u662f.cn\uff09\n\n\u3010P1 \u79d1\u6280\u5a92\u4f53/\u5e73\u53f0\u3011\n4. \u91cf\u5b50\u4f4d \u2192 `https://www.qbitai.com/category/huodong`\uff08browser\u5de5\u5177\uff09\uff0c\u627e\u5e7f\u5dde\u573a\u6b21\n5. \u5e7f\u4ea4\u4f1a \u2192 `https://www.cantonfair.org.cn`\uff08\u7b2c2\u671f\u8fdb\u884c\u4e2d4/23-27\uff0c\u4f46\u9700\u4f01\u4e1a\u8d44\u8d28\uff0c\u6807\u6ce8\"\u26a0\ufe0f\u9700\u4f01\u4e1a\u8d44\u8d28\"\uff09\n\n\u3010P1 \u8865\u5145\u3011\n6. \u817e\u8baf\u4f1a\u8bae \u2192 `https://meeting.tencent.com/activity-calendar/`\uff08\u67e5\u770b\u6d3b\u52a8\u9884\u544aTab\uff09\n7. CCF\u5e7f\u5dde \u2192 `https://www.ccf.org.cn/Events/`\uff08browser\uff09\n8. \u5e7f\u4e1c\u7701AI\u4ea7\u4e1a\u534f\u4f1a \u2192 `https://www.gdai.org.cn/`\uff08browser\uff09\n9. APPSO\uff08\u7231\u8303\u513f\uff09\u2192 `https://www.ifanr.com/tags/\u6d3b\u52a8`\uff08\u6ce8\u610f\uff1aAPPSO\u6d3b\u52a8\u4e3b\u8981\u901a\u8fc7\u5fae\u4fe1\u516c\u4f17\u53f7\u300c\u7231\u8303\u513f\u300d/\u300cAPPSO\u300d\u5ba3\u53d1\uff0c\u5b98\u7f51\u662f\u6587\u7ae0/\u798f\u5229\u7c7b\u5185\u5bb9\uff0c\u627e\u7ebf\u4e0b\u6d3b\u52a8\u76f8\u5173\u4fe1\u606f\uff09\n\n\u3010\u5df2\u77e5\u771f\u5b9e\u6d3b\u52a8\uff08\u622a\u81f32026-04-23\uff09\u3011\n- Build with AI \u5e7f\u5dde\u7ad9\uff0c2026-04-26\uff0cGDG\u5e7f\u5dde\uff0c\u514d\u8d39\uff0c\u62a5\u540d\uff1adevelopers.google.com/community/build-with-ai\n- \u91cf\u5b50\u4f4dAIGC\u5cf0\u4f1a\uff0c2026-05-20\uff0c\u5317\u4eac\uff08\u975e\u5e7f\u5dde\u26a0\ufe0f\u964d\u6743\uff09\n\n\u3010\u7b2c\u4e8c\u6b65\uff1a\u8fc7\u6ee4\u89c4\u5219\u3011\n- \u5730\u57df\uff1a\u5e7f\u5dde\u4f18\u5148\uff1b\u975e\u5e7f\u5dde\u6d3b\u52a8\u964d\u6743\u653e\u672b\u5c3e\n- \u4ef7\u683c\uff1a\u2264300\u5143\uff1b\u514d\u8d39\u4f18\u5148\n- \u62a5\u540d\uff1a\u4e2a\u4eba\u53ef\u62a5\uff1b\u6392\u9664\u4f01\u4e1a\u5b9e\u540d\u8ba4\u8bc1\u4e13\u573a\uff08\u5982\u5e7f\u4ea4\u4f1a\u4e3b\u4f53\u5c55\uff09\n- \u6392\u9664\uff1a\u5df2\u7ed3\u675f\u6d3b\u52a8\n\n\u3010\u7b2c\u4e09\u6b65\uff1a\u8f93\u51fa\u5230Obsidian\u3011\n\u8def\u5f84\uff1a`/Users/rosess/Documents/Obsidian Vault/Obsidian Vault/\u8d44\u6e90/03-\u7ebf\u4e0b\u8bb2\u5ea7/2026 \u5e74\u7ebf\u4e0b\u6d3b\u52a8/{\u4eca\u65e5\u65e5\u671f}-\u5e7f\u5dde\u6d3b\u52a8\u65e5\u62a5.md`\n\n\u683c\u5f0f\uff1a\n```\n# \u5e7f\u5dde\u6d3b\u52a8\u65e5\u62a5 | {\u65e5\u671f}\n\n> \u4eca\u65e5\u5171\u6536\u5f55 N \u573a\uff0c\u5176\u4e2d\u53ef\u62a5\u540d M \u573a\uff0c\u514d\u8d39 K \u573a\n\n## \u5e7f\u5dde \ud83c\udfd9\ufe0f\uff08\u6309\u76f8\u5173\u5ea6\u6392\u5e8f\uff09\n\n### [\u6d3b\u52a8\u540d] \u2b50\u2b50\u2b50\u2b50\u2b50\n- \u6765\u6e90\uff1a\u817e\u8baf\u4e91 / GDG \u5e7f\u5dde / ...\n- \u65f6\u95f4\uff1aYYYY-MM-DD HH:mm\n- \u5730\u70b9\uff1a\u5e7f\u5dde\u5e02XX\u533a\n- \u4ef7\u683c\uff1a\u514d\u8d39 / \u00a5XX\n- \u62a5\u540d\uff1a[\u94fe\u63a5]\n- \u7b80\u8bc4\uff1a\uff08\u9002\u5408xxx\uff0c\u8bf4\u660e\u539f\u56e0\uff09\n\n## \u5176\u4ed6\u5730\u533a\uff08\u975e\u5e7f\u5dde\uff0c\u4ec5\u4f9b\u53c2\u8003\uff09\n\n### [\u6d3b\u52a8\u540d]\n- \u6765\u6e90\uff1a...\n- \u65f6\u95f4\uff1a...\n- \u5730\u70b9\uff1aXX\uff08\u975e\u5e7f\u5dde\u26a0\ufe0f\uff09\n...\n```\n\n\u5199\u5165\u6587\u4ef6\u540e\u7528 `open -a Typora` \u6253\u5f00\u62a5\u544a\u5c55\u793a\u7ed9\u7528\u6237\u3002",
+      "skills": [
+        "guangzhou-offline-events",
+        "browser",
+        "web"
+      ],
+      "skill": "guangzhou-offline-events",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 * * *",
+        "display": "0 10 * * *"
+      },
+      "schedule_display": "0 10 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 12
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-04-23T11:28:29.818675+08:00",
+      "next_run_at": "2026-05-10T10:00:00+08:00",
+      "last_run_at": "2026-05-09T10:57:52.581370+08:00",
+      "last_status": "error",
+      "last_error": "TimeoutError: Cron job '\u5e7f\u5dde\u6d3b\u52a8\u65e5\u62a5' idle for 692s (limit 600s) \u2014 last activity: receiving stream response",
+      "last_delivery_error": null,
+      "deliver": "local",
+      "origin": null
+    },
+    {
+      "id": "787238ee9ef9",
+      "name": "\u7535\u5f71\u65e5\u62a5",
+      "prompt": "\u6267\u884c\u4ee5\u4e0b\u6b65\u9aa4\u6293\u53d6\u5927\u9646\u7535\u5f71\u4fe1\u606f\u5e76\u751f\u6210\u6bcf\u65e5\u7535\u5f71\u65e5\u62a5\uff1a\n\n\u3010\u7b2c\u4e00\u6b65\uff1a\u6293\u8c46\u74e3\u6b63\u5728\u70ed\u6620\uff08\u5e7f\u5dde\uff09\u3011\n\u4f7f\u7528 browser_navigate \u8bbf\u95ee `https://movie.douban.com/cinema/nowplaying/guangzhou/`\n\u7528 browser_console \u6267\u884c\u4ee5\u4e0b JS \u63d0\u53d6\u7535\u5f71\u5217\u8868\uff1a\n```javascript\n(function() {\n  var items = document.querySelectorAll('ul.lists li.list-item');\n  var movies = [];\n  for (var i = 0; i < items.length; i++) {\n    var item = items[i];\n    var stitleA = item.querySelector('li.stitle a');\n    var scoreEl = item.querySelector('.rating span');\n    movies.push({\n      title: stitleA ? stitleA.textContent.trim() : '',\n      url: stitleA ? stitleA.href : '',\n      movie_id: stitleA ? stitleA.href.match(/\\/subject\\/(\\d+)/)[1] : '',\n      score: scoreEl ? (scoreEl.className.match(/allstar(\\d+)/) ? parseInt(RegExp.$1)/10 : '') : ''\n    });\n  }\n  return JSON.stringify(movies);\n})();\n```\n\n\u3010\u7b2c\u4e8c\u6b65\uff1a\u6293\u8c46\u74e3\u5373\u5c06\u4e0a\u6620\uff08\u5e7f\u5dde\uff09\u3011\nbrowser_navigate \u8bbf\u95ee `https://movie.douban.com/cinema/later/guangzhou/`\n\u7528 browser_snapshot \u63d0\u53d6\u5373\u5c06\u4e0a\u6620\u7535\u5f71\uff08\u7535\u5f71\u540d\u3001\u7c7b\u578b\u3001\u4e0a\u6620\u65e5\u671f\u3001\u60f3\u770b\u4eba\u6570\uff09\n\n\u3010\u7b2c\u4e09\u6b65\uff1a\u83b7\u53d6 RT \u8bc4\u5206\uff08\u4ec5\u9488\u5bf9\u6709\u8c46\u74e3\u9ad8\u5206\u7684\u7535\u5f71\uff09\u3011\n\u5bf9\u8c46\u74e3\u8bc4\u5206 >= 7.0 \u7684\u7535\u5f71\uff0c\u7528 IMDb \u641c\u7d22\u5efa\u8bae API \u83b7\u53d6\u82f1\u6587\u540d\uff1a\ncurl -s \"https://v2.sg.media-imdb.com/suggestion/x/{\u4e2d\u6587\u540d_URL\u7f16\u7801}.json\"\n\u7136\u540e\u7528 browser_navigate \u8bbf\u95ee `https://www.rottentomatoes.com/search/?search={\u82f1\u6587\u540d}`\n\u5728\u5feb\u7167\u4e2d\u627e RT \u5206\u6570\u683c\u5f0f\uff1a\"Certified fresh score. 94%\" \u6216 \"Rotten score. 43%\"\n\n\u3010\u7b2c\u56db\u6b65\uff1a\u751f\u6210\u62a5\u544a\u3011\n\u7efc\u5408\u8bc4\u5206 = \u8c46\u74e3 + RT\uff08\u82e5\u6709\uff09\uff0c\u8f93\u51fa\u5230 Obsidian\uff1a\n\u8def\u5f84\uff1a/Users/rosess/Documents/Obsidian Vault/Obsidian Vault/\u6863\u6848/3_Resources/Movies/{YYYY-MM-DD}-\u7535\u5f71\u65e5\u62a5.md\n\n\u62a5\u544a\u7ed3\u6784\uff1a\n1. \u672c\u5468\u5fc5\u770b\u63a8\u8350\uff08\u8c46\u74e3 >= 7.5\uff09\n2. \u53e3\u7891\u9ed1\u9a6c\uff08\u8c46\u74e3 7.0-7.4\uff09\n3. \u5373\u5c06\u4e0a\u6620\uff08\u672a\u6765 2 \u5468\u91cd\u70b9\uff09\n4. \u5efa\u8bae\u8df3\u8fc7\uff08\u8c46\u74e3 < 6.0 \u6216 RT < 50%\uff09\n\n\u6ce8\u610f\uff1a\n- \u8c46\u74e3\u8be6\u60c5\u9875\u4f1a\u89e6\u53d1\u9a8c\u8bc1\u7801\uff0c\u4e0d\u8981\u9010\u4e2a\u8bbf\u95ee\n- \u7968\u623f\u6570\u636e\u6682\u7f3a\uff0c\u4e0d\u9700\u8981\u6293\u53d6\n- \u65f6\u5149\u7f51\u4e0d\u53ef\u7528\uff0c\u8df3\u8fc7\n- \u7528\u4e2d\u6587\u64b0\u5199\u62a5\u544a",
+      "skills": [
+        "movie-recommender",
+        "browser",
+        "web"
+      ],
+      "skill": "movie-recommender",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 * * *",
+        "display": "0 10 * * *"
+      },
+      "schedule_display": "0 10 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 13
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-04-23T12:18:19.124502+08:00",
+      "next_run_at": "2026-05-10T10:00:00+08:00",
+      "last_run_at": "2026-05-09T11:05:15.718463+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "local",
+      "origin": null
+    },
+    {
+      "id": "48e8b53cdb47",
+      "name": "\u6bcf\u5468\u7535\u5f71\u63a8\u8350",
+      "prompt": "\u6267\u884c\u4ee5\u4e0b\u6b65\u9aa4\u6293\u53d6\u5927\u9646\u7535\u5f71\u4fe1\u606f\u5e76\u751f\u6210\u6bcf\u5468\u7535\u5f71\u63a8\u8350\u62a5\u544a\uff1a\n\n\u3010\u7b2c\u4e00\u6b65\uff1a\u6293\u8c46\u74e3\u6b63\u5728\u70ed\u6620\uff08\u5e7f\u5dde\uff09\u3011\nbrowser_navigate \u8bbf\u95ee `https://movie.douban.com/cinema/nowplaying/guangzhou/`\n\u7528 browser_console \u6267\u884c JS \u63d0\u53d6\u5b8c\u6574\u7535\u5f71\u5217\u8868\uff08\u4ee3\u7801\u540c\u4e0a\u4e00\u6b65\u9aa4\uff09\uff1a\n```javascript\n(function() {\n  var items = document.querySelectorAll('ul.lists li.list-item');\n  var movies = [];\n  for (var i = 0; i < items.length; i++) {\n    var item = items[i];\n    var stitleA = item.querySelector('li.stitle a');\n    var scoreEl = item.querySelector('.rating span');\n    movies.push({\n      title: stitleA ? stitleA.textContent.trim() : '',\n      url: stitleA ? stitleA.href : '',\n      movie_id: stitleA ? stitleA.href.match(/\\/subject\\/(\\d+)/)[1] : '',\n      score: scoreEl ? (scoreEl.className.match(/allstar(\\d+)/) ? parseInt(RegExp.$1)/10 : '') : ''\n    });\n  }\n  return JSON.stringify(movies);\n})();\n```\n\n\u3010\u7b2c\u4e8c\u6b65\uff1a\u6293\u8c46\u74e3\u5373\u5c06\u4e0a\u6620\u3011\nbrowser_navigate \u8bbf\u95ee `https://movie.douban.com/cinema/later/guangzhou/`\n\u63d0\u53d6\u5373\u5c06\u4e0a\u6620\u7535\u5f71\uff08\u91cd\u70b9\u5173\u6ce8\u4e94\u4e00\u6863\u548c\u5176\u4ed6\u5047\u671f\u6863\uff09\n\n\u3010\u7b2c\u4e09\u6b65\uff1aRT \u8bc4\u5206\uff08\u4ec5\u5bf9\u9ad8\u5206\u7535\u5f71\uff09\u3011\n\u5bf9\u8c46\u74e3 >= 7.0 \u7684\u7535\u5f71\uff0ccurl IMDb \u5efa\u8bae API \u83b7\u53d6\u82f1\u6587\u540d\uff0c\u518d\u7528 browser \u8bbf\u95ee RT \u641c\u7d22\u9875\u627e\u8bc4\u5206\n\n\u3010\u7b2c\u56db\u6b65\uff1a\u751f\u6210\u6bcf\u5468\u6c47\u603b\u62a5\u544a\u3011\n\u8f93\u51fa\u5230\uff1a/Users/rosess/Documents/Obsidian Vault/Obsidian Vault/\u6863\u6848/3_Resources/Movies/\u6bcf\u5468\u7535\u5f71\u63a8\u8350-YYYY-Www.md\n\n\u62a5\u544a\u7ed3\u6784\uff1a\n1. \u672c\u5468\u5fc5\u770b\uff08\u8c46\u74e3 >= 7.5\uff09\n2. \u53e3\u7891\u9ed1\u9a6c\uff08\u8c46\u74e3 7.0-7.4\uff09\n3. \u672c\u5468\u4e0a\u6620\u65b0\u7247\n4. \u672a\u6765 2 \u5468\u524d\u77bb\uff08\u91cd\u70b9\u8282\u5047\u65e5\u6863\uff09\n5. \u672c\u5468\u4e0d\u503c\u5f97\u770b\uff08\u8c46\u74e3 < 6.0\uff09\n\n\u6bcf\u5468\u8986\u76d6\u5199\u5165\uff0c\u4fdd\u7559\u6700\u65b0\u4e00\u5468\u6570\u636e\u3002\n\n\u6ce8\u610f\uff1a\n- \u8c46\u74e3\u8be6\u60c5\u9875\u4f1a\u89e6\u53d1\u9a8c\u8bc1\u7801\uff0c\u4e0d\u8981\u9010\u4e2a\u8bbf\u95ee\n- \u7968\u623f\u6570\u636e\u6682\u7f3a\uff0c\u8df3\u8fc7\n- \u65f6\u5149\u7f51\u4e0d\u53ef\u7528\uff0c\u8df3\u8fc7\n- \u7528\u4e2d\u6587\u64b0\u5199\u62a5\u544a",
+      "skills": [
+        "movie-recommender",
+        "browser",
+        "web"
+      ],
+      "skill": "movie-recommender",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 * * 1",
+        "display": "0 10 * * 1"
+      },
+      "schedule_display": "0 10 * * 1",
+      "repeat": {
+        "times": null,
+        "completed": 4
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-04-23T12:18:32.758579+08:00",
+      "next_run_at": "2026-05-11T10:00:00+08:00",
+      "last_run_at": "2026-05-05T17:09:34.687870+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "local",
+      "origin": null
+    }
+  ],
+  "updated_at": "2026-05-09T12:22:09.651072+08:00"
+}
